@@ -20,3 +20,16 @@ $ conda activate mini-rag
 ```bash
 export PS1="\[\033[01;32m\]\u@\h:\w\n\[\033[00m\]\$ "
 ```
+## installation
+
+## install the requirement packages
+```bash
+$ pip install -r requirements.txt
+```
+
+### setup the eniveronment variable
+```bash
+$ cp .env.example .env
+```
+
+set your environment variables in the `.env` file. Like `OPEN_API_KEY` value.
