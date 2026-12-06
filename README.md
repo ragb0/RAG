@@ -33,3 +33,11 @@ $ cp .env.example .env
 ```
 
 set your environment variables in the `.env` file. Like `OPEN_API_KEY` value.
+
+## Run the FatAPI server
+```bash
+$ uvicorn main:app --reload --host 0.0.0.0 port 5000
+```
+
+## POSTMAN Collection 
+connected postman with the git repo 
