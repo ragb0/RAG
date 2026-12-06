@@ -1,0 +1,6 @@
+$kind: http-request
+name: wlecome-request
+description: ""
+url: "{{api}}/welcome"
+method: GET
+order: 3000
