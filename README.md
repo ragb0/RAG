@@ -34,6 +34,17 @@ $ cp .env.example .env
 
 set your environment variables in the `.env` file. Like `OPEN_API_KEY` value.
 
+
+## run docker compose services 
+
+```bash 
+$ cd docker 
+$ sudo docker compose up -d
+```
+
+- update '.env' with your credentials 
+
+
 ## Run the FatAPI server
 ```bash
 $ uvicorn main:app --reload --host 0.0.0.0 --port 5000
@@ -41,3 +52,4 @@ $ uvicorn main:app --reload --host 0.0.0.0 --port 5000
 
 ## POSTMAN Collection 
 connected postman with the git repo 
+
